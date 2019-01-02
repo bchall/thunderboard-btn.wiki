@@ -13,3 +13,6 @@ First you will need to find the MAC address of your Thunderboard. Follow these s
 1. Press SW-1 
 1. 04 should be returned
 
+# References
+
+https://www.silabs.com/documents/public/user-guides/ug164-thunderboard-react.pdf
