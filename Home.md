@@ -9,7 +9,7 @@ First you will need to find the MAC address of your Thunderboard. Follow these s
 1. `python example.py`
 1. Press SW-0 to connect (pair)
 1. 00 should be returned
-1. While still connected run the script again
+1. While still connected 
 1. Press SW-1 
 1. 04 should be returned
 
